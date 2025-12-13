@@ -111,9 +111,10 @@ LLM-Analysis-TDS-Project-2/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/saivijayragav/LLM-Analysis-TDS-Project-2.git
+git clone https://github.com/sk12-03/LLM-Analysis-TDS-Project-2.git
 cd LLM-Analysis-TDS-Project-2
 ```
+
 
 ### Step 2: Install Dependencies
 
